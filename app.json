@@ -1,0 +1,40 @@
+{
+  "id": "64727635-09ec-4c13-b71a-de9b93a0f780",
+  "name": "SBA-UpdateDados",
+  "publisher": "CADIA CONSULTING DO BRASIL LTDA",
+  "version": "1.0.0.3",
+  "brief": "SBA Update Dados",
+  "description": "SBA Update Dados",
+  "privacyStatement": "http://www.cadia-consulting.com.br/",
+  "EULA": "http://www.cadia-consulting.com.br/",
+  "help": "http://www.cadia-consulting.com.br/",
+  "url": "http://www.cadia-consulting.com.br/",
+  "logo": "./logo/LogoCadia.png",
+  "contextSensitiveHelpUrl": "http://www.cadia-consulting.com.br/",
+  "dependencies": [
+    {
+      "id": "dd663d2b-e8aa-44c4-ba1f-96f3bf189af6",
+      "publisher": "CADIA CONSULTING DO BRASIL LTDA",
+      "name": "Brazil Localization Dynamics 365 Business Central",
+      "version": "20.0.0.3"
+    }
+  ],
+  "screenshots": [],
+  "platform": "20.0.0.0",
+  "application": "21.0.0.0",
+  "idRanges": [
+    {
+      "from": 59100,
+      "to": 59149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "14.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}

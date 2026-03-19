@@ -1,0 +1,74 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+             
+            "name": "SBA_UAT_V27_13012026",
+            "request": "launch",
+            "type": "al",
+            "environmentType":"Sandbox"   ,
+            "tenant": "3688e59a-3259-4495-8f8b-39d3649166e4",
+            "environmentName": "SBA_UAT_V27_13012026",
+            "startupObjectId": 50000,
+            "startupObjectType": "Page",
+            "breakOnError": true,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync" 
+        
+        },
+        {
+             
+            "name": "SBA_UAT_BACKUP_271225",
+            "request": "launch",
+            "type": "al",
+            "environmentType":"Sandbox"   ,
+            "tenant": "3688e59a-3259-4495-8f8b-39d3649166e4",
+            "environmentName": "SBA_UAT_BACKUP_271225",
+            "startupObjectId": 70100,
+            "startupObjectType": "Page",
+            "breakOnError": true,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync" 
+        
+        }
+        ,
+        {
+             
+            "name": "HOMOLOG_2",
+            "request": "launch",
+            "type": "al",
+            "environmentType":"Sandbox"   ,
+            "tenant": "4b936a1a-46da-4fc0-9139-5ed68fffeaec",
+            "environmentName": "HOMOLOG_2",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": true,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync" 
+        
+        } ,
+        {
+             
+            "name": "SBA_UAT_SPED_13102025",
+            "request": "launch",
+            "type": "al",
+            "environmentType":"Sandbox"   ,
+            "tenant": "3688e59a-3259-4495-8f8b-39d3649166e4",
+            "environmentName": "SBA_UAT_SPED_13102025",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": true,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync" 
+        
+        }
+    ]
+}
